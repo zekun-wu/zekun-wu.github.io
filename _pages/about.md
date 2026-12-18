@@ -51,6 +51,7 @@ redirect_from:
   <section id="news" class="sw-grid sw-sec">
     <p class="sw-label sw-sec-label">03 — News</p>
     <ul class="sw-news sw-sec-main">
+      <li><span class="sw-news-date">2026 · 12</span><span>Our paper <a href="https://arxiv.org/abs/2609.13136" class="sw-u">From Review to Reuse</a> was accepted at CHI 2027.</span></li>
       <li><span class="sw-news-date">2026 · 04</span><span>Built and launched GazeTrac, a real-time system combining eye tracking with application-level attention analytics. <a href="https://gazetrac.com/" class="sw-u">gazetrac.com</a></span></li>
       <li><span class="sw-news-date">2026 · 01</span><span>Master's student Ole, whom I advised, successfully defended his thesis.</span></li>
       <li><span class="sw-news-date">2025 · 09</span><span>One paper accepted at IEEE Transactions on Human-Machine Systems.</span></li>
@@ -63,7 +64,7 @@ redirect_from:
     <p class="sw-label sw-sec-label">04 — Service</p>
     <div class="sw-service-a">
       <p class="sw-label sw-mute">Conference reviewer</p>
-      <p class="sw-service-body">ACM ICMI 2024 · ETRA 2025 · CHI 2026 · ETRA 2026</p>
+      <p class="sw-service-body">ACM ICMI 2024 · ETRA 2025 · CHI 2026 · ETRA 2026 · ETRA 2027</p>
     </div>
     <div class="sw-service-b">
       <p class="sw-label sw-mute">Journal reviewer</p>
