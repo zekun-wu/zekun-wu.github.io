@@ -15,7 +15,6 @@ redirect_from:
   <section id="top" class="sw-grid sw-sec sw-hero">
     <p class="sw-label sw-red sw-sec-label">01 — Research</p>
     <h1>Human–AI Interaction.</h1>
-    <p class="sw-deck">Keeping people in control of the AI they depend on.</p>
     <p class="sw-hero-lede">I approach this from two sides: the agent’s, by making what it is about to do visible and steerable; and the person’s, by sensing where their attention goes and when their reliance drifts.</p>
     <aside class="sw-fork" aria-label="Two research threads">
       <p class="sw-fork-head"><i class="sw-fork-root" aria-hidden="true"></i><span class="sw-label sw-mute">Two threads</span></p>
@@ -42,7 +41,7 @@ redirect_from:
       <p class="sw-portrait-cap">Saarbrücken, Germany</p>
     </div>
     <div class="sw-bio">
-      <p>I'm a Ph.D. student at the <a href="https://cix.cs.uni-saarland.de/" class="sw-u">Computational Interaction Lab</a>, Saarland University, Germany, where my research centers on <strong>human–AI interaction</strong>.</p>
+      <p>I'm a researcher at the <a href="https://cix.cs.uni-saarland.de/" class="sw-u">Computational Interaction Lab</a>, Saarland University, Germany, where my research centers on <strong>human–AI interaction</strong>.</p>
       <p class="sw-bio-note">I also have prior research experience in human reliability analysis and data visualization.</p>
     </div>
   </section>
@@ -51,11 +50,49 @@ redirect_from:
   <section id="news" class="sw-grid sw-sec">
     <p class="sw-label sw-sec-label">03 — News</p>
     <ul class="sw-news sw-sec-main">
-      <li><span class="sw-news-date">2026 · 12</span><span>Our paper was accepted at CHI 2027.</span></li>
-      <li><span class="sw-news-date">2026 · 04</span><span>Built and launched GazeTrac, a real-time system combining eye tracking with application-level attention analytics. <a href="https://gazetrac.com/" class="sw-u">gazetrac.com</a></span></li>
-      <li><span class="sw-news-date">2026 · 01</span><span>Master's student Ole, whom I advised, successfully defended his thesis.</span></li>
-      <li><span class="sw-news-date">2025 · 09</span><span>One paper accepted at IEEE Transactions on Human-Machine Systems.</span></li>
-      <li><span class="sw-news-date">2025 · 03</span><span>Our paper was accepted at ETRA 2025.</span></li>
+      <li>
+        <time datetime="2026-12">Dec 2026</time>
+        <svg viewBox="0 0 64 48" aria-hidden="true" focusable="false">
+          <path d="M3 38Q28 -3 61 29" fill="none" stroke="var(--sw-blue)" stroke-width="4"/>
+          <path d="M13 25V37M22 18V35M31 15V34M40 16V32M49 20V31" stroke="var(--sw-blue)" stroke-width="2.5"/>
+          <path d="M0 37L64 27V32L0 42Z" fill="var(--sw-ink)"/>
+          <path d="M51 0Q52 8 60 9Q52 10 51 18Q50 10 42 9Q50 8 51 0Z" fill="var(--sw-red)"/>
+        </svg>
+        <p>Our paper was accepted at <strong>CHI 2027</strong>.</p>
+      </li>
+      <li>
+        <time datetime="2026-04">Apr 2026</time>
+        <span class="sw-gazetrac" aria-hidden="true"></span>
+        <p>I built and launched <a href="https://gazetrac.com/" class="sw-u">GazeTrac</a>, a real-time system that combines eye tracking with attention analytics for individual applications.</p>
+      </li>
+      <li>
+        <time datetime="2026-01">Jan 2026</time>
+        <svg viewBox="0 0 64 48" aria-hidden="true" focusable="false">
+          <path d="M14 22V35Q32 47 50 35V22L32 30Z" fill="var(--sw-blue)"/>
+          <path d="M1 17L32 4L63 17L32 30Z" fill="var(--sw-ink)"/>
+          <path d="M32 17L56 21V34" fill="none" stroke="var(--sw-red)" stroke-width="3"/>
+          <path d="M56 29L60 42H52Z" fill="var(--sw-red)"/>
+        </svg>
+        <p><strong>Ole</strong>, a master’s student I advised, successfully defended his thesis.</p>
+      </li>
+      <li>
+        <time datetime="2025-09">Sep 2025</time>
+        <svg viewBox="0 0 64 48" aria-hidden="true" focusable="false">
+          <path d="M32 1L58 24L32 47L6 24Z" fill="var(--sw-blue)"/>
+          <path d="M18 16L30 20V35L18 31ZM46 16L34 20V35L46 31Z" fill="var(--sw-paper)"/>
+          <circle cx="32" cy="13" r="4" fill="var(--sw-red)"/>
+        </svg>
+        <p><strong>IEEE Transactions on Human-Machine Systems</strong> accepted our paper.</p>
+      </li>
+      <li>
+        <time datetime="2025-03">Mar 2025</time>
+        <svg viewBox="0 0 64 48" aria-hidden="true" focusable="false">
+          <path d="M2 24Q32 -11 62 24Q32 59 2 24Z" fill="var(--sw-blue)"/>
+          <circle cx="32" cy="24" r="15" fill="var(--sw-paper)"/>
+          <circle cx="32" cy="24" r="10" fill="var(--sw-red)"/>
+        </svg>
+        <p>Our paper was accepted at <strong>ETRA 2025</strong>.</p>
+      </li>
     </ul>
   </section>
 
@@ -64,7 +101,7 @@ redirect_from:
     <p class="sw-label sw-sec-label">04 — Service</p>
     <div class="sw-service-a">
       <p class="sw-label sw-mute">Conference reviewer</p>
-      <p class="sw-service-body">ACM ICMI 2024 · ETRA 2025 · CHI 2026 · ETRA 2026 · ETRA 2027</p>
+      <p class="sw-service-body">ACM&nbsp;ICMI&nbsp;2024 · ETRA&nbsp;2025 · CHI&nbsp;2026 · ETRA&nbsp;2026 · ETRA&nbsp;2027</p>
     </div>
     <div class="sw-service-b">
       <p class="sw-label sw-mute">Journal reviewer</p>
