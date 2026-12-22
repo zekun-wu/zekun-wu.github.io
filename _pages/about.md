@@ -13,21 +13,25 @@ redirect_from:
 
   <!-- 01 Research -->
   <section id="top" class="sw-grid sw-sec sw-hero">
-    <p class="sw-label sw-red sw-sec-label">01 — Research</p>
+    <p class="sw-label sw-red sw-sec-label"><b>01</b> Research</p>
     <h1>Human–AI Interaction.</h1>
-    <p class="sw-hero-lede">I approach this from two sides: the agent’s, by making what it is about to do visible and steerable; and the person’s, by sensing where their attention goes and when their reliance drifts.</p>
+    <p class="sw-hero-lede">I approach this from two sides: <span>the agent’s, by making what it is about to do visible and steerable</span>; and <span>the person’s, by sensing where their attention goes and when their reliance drifts</span>.</p>
     <aside class="sw-fork" aria-label="Two research threads">
       <p class="sw-fork-head"><i class="sw-fork-root" aria-hidden="true"></i><span class="sw-label sw-mute">Two threads</span></p>
       <ol class="sw-fork-list">
         <li class="sw-fork-item">
           <i class="sw-fork-branch" aria-hidden="true"></i>
-          <span class="sw-fork-idx">A</span>
-          <span class="sw-fork-txt"><strong>Overseeing AI agents</strong><small>Preview · review · steer</small></span>
+          <button type="button" aria-pressed="false">
+            <span class="sw-fork-idx">A</span>
+            <span class="sw-fork-txt"><strong>Overseeing AI agents</strong><small>Preview · review · steer</small></span>
+          </button>
         </li>
         <li class="sw-fork-item">
           <i class="sw-fork-branch" aria-hidden="true"></i>
-          <span class="sw-fork-idx">B</span>
-          <span class="sw-fork-txt"><strong>Sensing attention and reliance</strong><small>Gaze · behavior · timing</small></span>
+          <button type="button" aria-pressed="false">
+            <span class="sw-fork-idx">B</span>
+            <span class="sw-fork-txt"><strong>Sensing attention and reliance</strong><small>Gaze · behavior · timing</small></span>
+          </button>
         </li>
       </ol>
     </aside>
@@ -35,7 +39,7 @@ redirect_from:
 
   <!-- 02 About -->
   <section id="about" class="sw-grid sw-sec">
-    <p class="sw-label sw-sec-label">02 — About</p>
+    <p class="sw-label sw-sec-label"><b>02</b> About</p>
     <div class="sw-about-photo">
       <img src="/images/Zekun%20Wu.jpg" alt="Portrait of Zekun Wu" class="sw-portrait">
       <p class="sw-portrait-cap">Saarbrücken, Germany</p>
@@ -48,7 +52,7 @@ redirect_from:
 
   <!-- 03 News -->
   <section id="news" class="sw-grid sw-sec">
-    <p class="sw-label sw-sec-label">03 — News</p>
+    <p class="sw-label sw-sec-label"><b>03</b> News</p>
     <ul class="sw-news sw-sec-main">
       <li>
         <time datetime="2026-12">Dec 2026</time>
@@ -98,7 +102,7 @@ redirect_from:
 
   <!-- 04 Service -->
   <section id="service" class="sw-grid sw-sec">
-    <p class="sw-label sw-sec-label">04 — Service</p>
+    <p class="sw-label sw-sec-label"><b>04</b> Service</p>
     <div class="sw-service-a">
       <p class="sw-label sw-mute">Conference reviewer</p>
       <p class="sw-service-body">ACM&nbsp;ICMI&nbsp;2024 · ETRA&nbsp;2025 · CHI&nbsp;2026 · ETRA&nbsp;2026 · ETRA&nbsp;2027</p>
@@ -111,7 +115,7 @@ redirect_from:
 
   <!-- 05 Contact -->
   <section id="contact" class="sw-grid sw-sec sw-sec--end">
-    <p class="sw-label sw-sec-label">05 — Contact</p>
+    <p class="sw-label sw-sec-label"><b>05</b> Contact</p>
     <ul class="sw-contact-list">
       <li><a href="mailto:wu_zekun@outlook.com" class="sw-u1">wu_zekun@outlook.com</a></li>
       <li><a href="https://scholar.google.com/citations?user=VTpw1JwAAAAJ&hl=en" class="sw-u1">Google Scholar</a></li>
@@ -122,17 +126,5 @@ redirect_from:
   </section>
 
 {% include sw-footer.html %}
-
-<script>
-(function () {
-  var hero = document.querySelector('.sw-hero');
-  if (!hero) return;
-  function grow() { hero.classList.add('is-grown'); }
-  if (!window.matchMedia('(hover: hover)').matches) { grow(); return; }
-  hero.addEventListener('mouseenter', grow, { once: true });
-  hero.addEventListener('focusin', grow, { once: true });
-  window.setTimeout(grow, 4000);
-})();
-</script>
 
 </div>
